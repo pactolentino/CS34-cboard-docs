@@ -26,3 +26,4 @@ This setting allows the user to adjust the font size on Cboard.
 2. Select your preferred font size from <i>Standard, Large, </i>and <i>Extra Large.</i>
 3. To keep the changes, click <b>Save</b> on the upper right-hand corner before exiting.
 
+### Hide Output Bar
